@@ -1,0 +1,1 @@
+"""MCP simulated tool implementations."""
